@@ -47,6 +47,7 @@ Tecnologias que uso ou estou estudando.
 <p>
   <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=c9d1d9" alt="Python" />
   <img src="https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=postgresql&logoColor=c9d1d9" alt="SQL" />
+  <img src="https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=c9d1d9" alt="Java" />
   <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=c9d1d9" alt="JavaScript" />
   <img src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=c9d1d9" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css&logoColor=c9d1d9" alt="CSS3" />
