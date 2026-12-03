@@ -54,13 +54,6 @@ Tecnologias que uso ou estou estudando.
   <img src="https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css&logoColor=c9d1d9" alt="CSS3" />
 </p>
 
-**Dados**
-
-<p>
-  <img src="https://img.shields.io/badge/Power_BI-161b22?style=flat-square" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Excel-161b22?style=flat-square" alt="Excel" />
-</p>
-
 **Ferramentas**
 
 <p>
