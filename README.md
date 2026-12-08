@@ -5,7 +5,7 @@
 <br />
 
 <img src="assets/badges/status.svg" alt="Status: estudando" />
-<img src="assets/badges/foco.svg" alt="Foco: Análise de Dados e Desenvolvimento" />
+<img src="assets/badges/foco.svg" alt="Foco: Desenvolvimento de Software" />
 <img src="assets/badges/objetivo.svg" alt="Objetivo: estágio" />
 
 </div>
@@ -14,15 +14,15 @@
 
 ### ▓▒░ Sobre mim
 
-Estudante de **Engenharia de Software** com interesse em **Análise de Dados** e desenvolvimento de software.
+Estudante de **Engenharia de Software** com interesse em desenvolvimento de software, dados e tecnologia.
 
 Uso este espaço para registrar o que estou aprendendo e para construir, projeto a projeto, o meu portfólio.
 
 ```text
 > curso ........ Engenharia de Software
-> foco ......... Análise de Dados e Desenvolvimento
-> interesses ... desenvolvimento de software, tecnologia
-> objetivo ..... estágio em dados ou desenvolvimento
+> foco ......... Desenvolvimento de Software
+> interesses ... programação, dados, tecnologia
+> objetivo ..... estágio em tecnologia
 ```
 
 <details>
@@ -30,9 +30,9 @@ Uso este espaço para registrar o que estou aprendendo e para construir, projeto
 
 <br />
 
-Software Engineering student interested in **Data Analysis** and software development.
+Software Engineering student interested in software development, data and technology.
 
-I use this space to document what I'm learning and to build my portfolio, one project at a time. Looking for internship opportunities in data or software development.
+I use this space to document what I'm learning and to build my portfolio, one project at a time. Looking for internship opportunities in technology.
 
 </details>
 
