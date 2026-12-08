@@ -4,9 +4,9 @@
 
 <br />
 
-<img src="https://img.shields.io/badge/STATUS-ESTUDANDO-161b22?style=flat-square&labelColor=30363d" alt="Status: estudando" />
-<img src="https://img.shields.io/badge/FOCO-AN%C3%81LISE_DE_DADOS_E_DESENVOLVIMENTO-161b22?style=flat-square&labelColor=30363d" alt="Foco: Análise de Dados e Desenvolvimento" />
-<img src="https://img.shields.io/badge/OBJETIVO-EST%C3%81GIO-161b22?style=flat-square&labelColor=30363d" alt="Objetivo: estágio" />
+<img src="assets/badges/status.svg" alt="Status: estudando" />
+<img src="assets/badges/foco.svg" alt="Foco: Análise de Dados e Desenvolvimento" />
+<img src="assets/badges/objetivo.svg" alt="Objetivo: estágio" />
 
 </div>
 
@@ -45,20 +45,20 @@ Tecnologias que uso ou estou estudando.
 **Linguagens**
 
 <p>
-  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=c9d1d9" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=postgresql&logoColor=c9d1d9" alt="SQL" />
-  <img src="https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=c9d1d9" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=c9d1d9" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=c9d1d9" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=c9d1d9" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css&logoColor=c9d1d9" alt="CSS3" />
+  <img src="assets/badges/python.svg" alt="Python" />
+  <img src="assets/badges/sql.svg" alt="SQL" />
+  <img src="assets/badges/java.svg" alt="Java" />
+  <img src="assets/badges/javascript.svg" alt="JavaScript" />
+  <img src="assets/badges/typescript.svg" alt="TypeScript" />
+  <img src="assets/badges/html5.svg" alt="HTML5" />
+  <img src="assets/badges/css3.svg" alt="CSS3" />
 </p>
 
 **Ferramentas**
 
 <p>
-  <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=c9d1d9" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=c9d1d9" alt="GitHub" />
+  <img src="assets/badges/git.svg" alt="Git" />
+  <img src="assets/badges/github.svg" alt="GitHub" />
 </p>
 
 <br />
